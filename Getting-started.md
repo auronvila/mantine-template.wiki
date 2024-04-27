@@ -1,0 +1,1 @@
+After you've successfully cloned the repo and run the application you need to make some app configurations or specifications. 
