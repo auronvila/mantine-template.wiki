@@ -1,1 +1,1 @@
-Welcome to the mantine-template wiki!
+Welcome to the mantine template.
