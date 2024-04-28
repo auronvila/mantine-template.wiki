@@ -22,7 +22,7 @@ _**path**_: the path user will be sent when it clicks the button.
 
 _**title**_: title of the navigation.
 
-_**translateKey**_: the app suports internationalization so this key will be the key that you will use for different languages for more information check ou the [internationalization page](https://github.com/auronvila/mantine-template/wiki/Internationalization).
+_**translateKey**_: the app suports internationalization so this key will be the key that you will use for different languages, for more information check ou the [internationalization page](https://github.com/auronvila/mantine-template/wiki/Internationalization).
 
 _**icon**_: the icon that will be displayed in the sideBar.
 
@@ -32,3 +32,66 @@ _**subMenu**_: is a way to use the [nav links group](https://ui.mantine.dev/comp
 
 
 ## SimpleLayout
+
+If you will use the SimpleSideBar or Simplelayout these are the things that you can create using the _**navigationConfig**_. When you add objects in the navigationConfig they will be translated to sideNav buttons.
+
+```Typescript
+const navigationConfig: NavigationTree[] = [
+  {
+    key: 'dashboard',
+    path: 'dashboard',
+    title: 'nav.dashboard',
+    translateKey: 'nav.dashboard',
+    icon: IconDashboard,
+    authority: [],
+    subMenu: []
+  },
+  {
+    key: 'users',
+    path: 'users',
+    title: 'Users',
+    translateKey: '',
+    icon: IconUser,
+    authority: [],
+    subMenu: [
+    ]
+  },
+];
+
+```
+
+For example this object above gives us this output in the app:
+
+![simple side bar image](https://raw.githubusercontent.com/auronvila/mantine-template/main/public/navigationExamples/SimpleSideBar.png?token=GHSAT0AAAAAACN42ZOOBRVLMYQBPX2XI4F4ZRODPHA)
+
+But if you define a submenu it will use the [nav links group](https://ui.mantine.dev/component/navbar-links-group/) automatically. For example if you define a subMenu:
+
+```Typescript
+const navigationConfig: NavigationTree[] = [
+  {
+    key: 'dashboard',
+    path: 'dashboard',
+    title: 'Dashboard',
+    translateKey: '',
+    icon: IconDashboard,
+    authority: [],
+    subMenu: [
+      {
+        key: 'users',
+        path: 'users',
+        title: 'Users',
+        translateKey: '',
+      },
+    ]
+  },
+];
+``` 
+
+The output will be like this:
+
+![side nav image](https://raw.githubusercontent.com/auronvila/mantine-template/main/public/navigationExamples/SimpleSideBar1.png?token=GHSAT0AAAAAACN42ZOOVUHUIETDO5SOAL2CZRODUMA)
+
+_<u>**Note:** When you define the `subMenu`, the `dropDown` in this case, `Dashboard`, will serve just as a dropdown and not a routing button. In this case, if we want to use the `subMenu`, the path in the parent element can be ignored because it will not be clickable.</u>_
+
+
+
