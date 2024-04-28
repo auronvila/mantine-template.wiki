@@ -70,7 +70,7 @@ But if you define a submenu it will use the [nav links group](https://ui.mantine
 const navigationConfig: NavigationTree[] = [
   {
     key: 'dashboard',
-    path: 'dashboard',
+    path: '/dashboard',
     title: 'Dashboard',
     translateKey: '',
     icon: IconDashboard,
@@ -78,7 +78,7 @@ const navigationConfig: NavigationTree[] = [
     subMenu: [
       {
         key: 'users',
-        path: 'users',
+        path: '/users',
         title: 'Users',
         translateKey: '',
       },
@@ -92,6 +92,8 @@ The output will be like this:
 ![side nav image](https://raw.githubusercontent.com/auronvila/mantine-template/main/public/navigationExamples/SimpleSideBar1.png?token=GHSAT0AAAAAACN42ZOOVUHUIETDO5SOAL2CZRODUMA)
 
 _<u>**Note:** When you define the `subMenu`, the `dropDown` in this case, `Dashboard`, will serve just as a dropdown and not a routing button. In this case, if we want to use the `subMenu`, the path in the parent element can be ignored because it will not be clickable.</u>_
+
+_**Caution**_: Do not skip the `/` in the path or the active css styles will not be applied.
 
 
 
