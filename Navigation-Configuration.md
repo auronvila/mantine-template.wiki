@@ -31,7 +31,7 @@ _**authority**_: the authority of the users that can access to this navigation b
 _**subMenu**_: is a way to use the [nav links group](https://ui.mantine.dev/component/navbar-links-group/) in the _**SimpleSideBar**_, define the sub links in the _**DeckedSideBar**_, do not have any impact in the _**CollapsedSideBar**_. You can find more information and examples about each sidebar and its details below.
 
 
-## SimpleLayout
+## SimpleSideBar
 
 If you will use the SimpleSideBar or Simplelayout these are the things that you can create using the _**navigationConfig**_. When you add objects in the navigationConfig they will be translated to sideNav buttons.
 
