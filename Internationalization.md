@@ -1,0 +1,1 @@
+this page will describe the internationalization in the app
