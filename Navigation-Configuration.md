@@ -94,7 +94,14 @@ The output will be like this:
 _<u>**Note:** When you define the `subMenu`, the `dropDown` in this case, `Dashboard`, will serve just as a dropdown and not a routing button. In this case, if we want to use the `subMenu`, the path in the parent element can be ignored because it will not be clickable.</u>_
 
 _**Caution**_: Do not skip the `/` in the path or the active css styles will not be applied.
+***
 
 ## DeckedSideBar
 
+![deckedSideBar image](https://raw.githubusercontent.com/auronvila/mantine-template/main/public/navigationExamples/DeckedSideBarImage.png?token=GHSAT0AAAAAACN42ZOPM2BEOXVJIIH6HCTWZRPRKJA)
 
+![decked side bar img code](https://raw.githubusercontent.com/auronvila/mantine-template/main/public/navigationExamples/DeckedSideBarImage1.png?token=GHSAT0AAAAAACN42ZOO3P7RL6CQW6XWNZQEZRPRQRQ)
+
+The navigation for DeckedSideBar is divided in two routes the main links will be the ones who get displayed in icons and the subLinks can be one or a list will be displayed according to its mainLink or parent.
+
+_**Caution**_: Please add the navigation according to the picture above and be careful in `/` character, if you are having issues with active link not being active when you are in the route that should be active you have probably something wrong with your `/` placement, in the mainLink you _**need to specify**_ the '/' in the subLink you _**do not need**_ to specify the `/`.
