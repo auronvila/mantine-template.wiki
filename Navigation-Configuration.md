@@ -62,7 +62,7 @@ const navigationConfig: NavigationTree[] = [
 
 For example this object above gives us this output in the app:
 
-![simple side bar image](https://raw.githubusercontent.com/auronvila/mantine-template/main/public/navigationExamples/SimpleSideBar.png?token=GHSAT0AAAAAACN42ZOOBRVLMYQBPX2XI4F4ZRODPHA)
+![simple side bar image](https://raw.githubusercontent.com/auronvila/mantine-template/main/public/navigationExamples/SimpleSideBar.png?token=GHSAT0AAAAAACN42ZOOHWJOTPTTEB2PE4KQZRPRETQ)
 
 But if you define a submenu it will use the [nav links group](https://ui.mantine.dev/component/navbar-links-group/) automatically. For example if you define a subMenu:
 
@@ -89,7 +89,7 @@ const navigationConfig: NavigationTree[] = [
 
 The output will be like this:
 
-![side nav image](https://raw.githubusercontent.com/auronvila/mantine-template/main/public/navigationExamples/SimpleSideBar1.png?token=GHSAT0AAAAAACN42ZOOVUHUIETDO5SOAL2CZRODUMA)
+![side nav image](https://raw.githubusercontent.com/auronvila/mantine-template/main/public/navigationExamples/SimpleSideBar1.png?token=GHSAT0AAAAAACN42ZOPDAVP6V5W6AECJSYAZRPRFCQ)
 
 _<u>**Note:** When you define the `subMenu`, the `dropDown` in this case, `Dashboard`, will serve just as a dropdown and not a routing button. In this case, if we want to use the `subMenu`, the path in the parent element can be ignored because it will not be clickable.</u>_
 
