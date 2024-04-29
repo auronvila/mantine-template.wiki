@@ -4,8 +4,8 @@ You can start by checking the [Getting Started](https://github.com/auronvila/man
 
 Other pages that you might be interested in:
 
-[Internationalization](https://github.com/auronvila/mantine-template/wiki/Internationalization),
+[Internationalization](https://github.com/auronvila/mantine-template/wiki/Internationalization)
 
-[Navigation Configuration](https://github.com/auronvila/mantine-template/wiki/Navigation-Configuration),
+[Navigation Configuration](https://github.com/auronvila/mantine-template/wiki/Navigation-Configuration)
 
-[Route Configuration](https://github.com/auronvila/mantine-template/wiki/Route-configuration),
+[Route Configuration](https://github.com/auronvila/mantine-template/wiki/Route-configuration)
