@@ -105,3 +105,37 @@ _**Caution**_: Do not skip the `/` in the path or the active css styles will not
 The navigation for DeckedSideBar is divided in two routes the main links will be the ones who get displayed in icons and the subLinks can be one or a list will be displayed according to its mainLink or parent.
 
 _**Caution**_: Please add the navigation according to the picture above and be careful in `/` character, if you are having issues with active link not being active when you are in the route that should be active you have probably something wrong with your `/` placement, in the mainLink you _**need to specify**_ the '/' in the subLink you _**do not need**_ to specify the `/`.
+
+***
+## CollapsedSideBar
+
+![collapsed side bar img](https://raw.githubusercontent.com/auronvila/mantine-template/main/public/navigationExamples/CollapsedSideBar.png?token=GHSAT0AAAAAACN42ZOOQFDMRUIWDRYV2XAAZRPR3NQ)
+
+To achive the navigation of the image above you need to have a navigationConfig like this:
+
+```Typescript
+const navigationConfig: NavigationTree[] = [
+  {
+    key: 'dashboard',
+    path: 'dashboard',
+    title: 'Dashboard',
+    translateKey: '',
+    icon: IconDashboard,
+    authority: [],
+    subMenu: []
+  },
+  {
+    key: 'users',
+    path: 'users',
+    title: 'Users',
+    translateKey: '',
+    icon: IconUser,
+    authority: [],
+    subMenu: []
+  },
+];
+
+```
+
+_<u>**Note:** In CollapsedSideBar you _**cannot**_ use the nav links group and the subMenu is ignored.</u>_
+
