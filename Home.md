@@ -9,3 +9,5 @@ Other pages that you might be interested in:
 [Navigation Configuration](https://github.com/auronvila/mantine-template/wiki/Navigation-Configuration)
 
 [Route Configuration](https://github.com/auronvila/mantine-template/wiki/Route-configuration)
+
+[Redux Setup](https://github.com/auronvila/mantine-template/wiki/Redux-Store)
