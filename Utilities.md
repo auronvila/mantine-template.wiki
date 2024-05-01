@@ -7,3 +7,7 @@ The useAuth hook facilitates user authentication within the application, ensurin
 ### useAuthority
 
 This hook is used by the app internally for managing the role based routes and navigation. The role based routes and navigation is still in beta when the tests will be finished the docs will be updated.
+
+##useLocale
+
+Another hook used internally by the app to set up the [Internationalization](https://github.com/auronvila/mantine-template/wiki/Internationalization).
