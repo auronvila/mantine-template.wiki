@@ -11,3 +11,5 @@ Other pages that you might be interested in:
 [Route Configuration](https://github.com/auronvila/mantine-template/wiki/Route-configuration)
 
 [Redux Setup](https://github.com/auronvila/mantine-template/wiki/Redux-Store)
+
+[Utilities](https://github.com/auronvila/mantine-template/wiki/Utilities)
