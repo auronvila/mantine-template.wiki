@@ -11,3 +11,12 @@ This hook is used by the app internally for managing the role based routes and n
 ##useLocale
 
 Another hook used internally by the app to set up the [Internationalization](https://github.com/auronvila/mantine-template/wiki/Internationalization).
+
+### useQuery
+
+This hook is used to get the current path of the app.
+
+
+### deepParseJson.ts
+
+The deepParser is used to parse the values that stored in localStorage by the redux-persist.
