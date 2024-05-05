@@ -13,3 +13,5 @@ Other pages that you might be interested in:
 [Redux Setup](https://github.com/auronvila/mantine-template/wiki/Redux-Store)
 
 [Utilities](https://github.com/auronvila/mantine-template/wiki/Utilities)
+
+[Mock api](https://github.com/auronvila/mantine-template/wiki/Mock-Api)
