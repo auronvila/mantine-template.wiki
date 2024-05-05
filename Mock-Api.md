@@ -1,0 +1,1 @@
+explain how the mock api is working in this template
