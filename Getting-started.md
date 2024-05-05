@@ -4,10 +4,11 @@ _/src/configs/app.config.ts:_
 
 ```Typescript
 const appConfig: AppConfig = {
-  layoutType: LayoutTypes.CollapsedSideBar,
-  apiPrefix: 'https://example.com/',
+  layoutType: LayoutTypes.SimpleSideBar,
+  apiPrefix: '',
   authenticatedEntryPath: '/dashboard',
   unAuthenticatedEntryPath: '/sign-in',
+  enableMock: true,
   locale: 'en',
 }
 ```
@@ -46,3 +47,7 @@ Is the initial route that the user will be sent to when the user gets **unAuthen
 
 ## Locale
 Is the initial language that the app will use.
+
+
+## enableMock
+if this value is true the app will use fake api and send requests to mock backend server. If you set the value to false you need to add the baseUrl of your backend domain to `apiPrefix` and if you set it to true you can leave it empty.
