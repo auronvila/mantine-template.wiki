@@ -26,7 +26,7 @@ _**translateKey**_: the app suports internationalization so this key will be the
 
 _**icon**_: the icon that will be displayed in the sideBar.
 
-_**authority**_: the authority of the users that can access to this navigation button (if you leave it blank it will be seen by anyone), it is not tested I will be testing and updating the documentation.
+_**authority**_: the authority of the users that can access to this navigation button (if you leave it blank it will be seen by anyone).
 
 _**subMenu**_: is a way to use the [nav links group](https://ui.mantine.dev/component/navbar-links-group/) in the _**SimpleSideBar**_, define the sub links in the _**DeckedSideBar**_, do not have any impact in the _**CollapsedSideBar**_. You can find more information and examples about each sidebar and its details below.
 
