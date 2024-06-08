@@ -36,6 +36,5 @@ _**path**_: the path that is responsible for rendering the component.
 
 **_component_**: the component that will get rendered when the user accesses the specified route.
 
-_**authority**_: The roles that will have access to this route(if you leave it as a blank array it will be accessed by anyone). I am currently 
- developing a role based backend and when I finish testing I will provide role based examples too.
+_**authority**_: The roles that will have access to this route(if you leave it as a blank array it will be accessed by anyone).
 
