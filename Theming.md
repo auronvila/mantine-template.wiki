@@ -1,2 +1,2 @@
-# Theming your dashboard for better experience
+# Theming your dashboard for a better user experience
 You can use [mantinehub.com](https://mantinehub.com/) to create a theme for your dashboard and you can import the created theme object into the dashboard template.
